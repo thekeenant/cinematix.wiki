@@ -1,0 +1,1 @@
+Hello developers! If you want to use the API, add the jar release file to your libraries. `Cinematix` is the class that stores the points and generates a path.
